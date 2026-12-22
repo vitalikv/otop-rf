@@ -1,4 +1,10 @@
 
+<?php
+$isWarmFloor = $infProject['settings']['project'] === 'warm_floor';
+if ($isWarmFloor) {
+    $shop = require __DIR__.'/../../include/shop.php';
+}
+?>
 <style type="text/css">
 .background_main_menu 
 {
@@ -17,6 +23,8 @@
 	margin: auto;
 	width: 900px;
 	height: 650px;
+	max-height: 100%;
+	min-width: 0;
 	background: white;
 	box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.5);
 	display: flex;
@@ -328,6 +336,51 @@
 }
 
 
+.window_main_menu .shop-links
+{
+    height: auto;
+    flex: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 22px;
+    padding: 12px;
+    background: #f7f7f7;
+    border-top: 1px solid #e3e3e3;
+    color: #6b6b6b;
+    font-size: 14px;
+    text-align: center;
+}
+
+.shop-links span a { white-space: nowrap; }
+
+.shop-links a
+{
+    color: #606060;
+    text-decoration: underline;
+    text-decoration-color: #b0b0b0;
+    text-underline-offset: 2px;
+}
+
+.shop-links a:hover,
+.shop-links a:focus-visible
+{
+    color: #235d8c;
+    text-decoration-color: currentColor;
+}
+
+.shop-contacts a
+{
+    color: #235d8c;
+    text-decoration: underline;
+}
+
+.shop-contacts
+{
+    margin: 40px auto;
+    line-height: 1.8;
+    text-align: center;
+}
+
 .button_reset_pass_1
 {
 	margin: auto;
@@ -408,7 +461,7 @@
 									</div>
 									<div class="window_main_menu_content_1_wrap_1" nameId="wm_list_load">
 										<div class="wm_reg_13 wm_reg_border_1 wm_reg_text_1">
-											Чтобы  сохранить или загрузить проект, вам нужно авторизоваться. 
+											Чтобы открыть сохранённый проект, войдите в аккаунт<?= $isWarmFloor ? ' с действующей подпиской' : '' ?>.
 										
 											<div style="max-width: 200px; margin: auto;">
 												<div nameId="bl_inf_regin_l" class="window_main_menu_button_reg_1 button_gradient_1">
@@ -425,7 +478,7 @@
 									</div>
 									<div class="window_main_menu_content_1_wrap_1" nameId="wm_list_save">
 										<div class="wm_reg_13 wm_reg_border_1 wm_reg_text_1">
-											Чтобы  сохранить или загрузить проект, вам нужно авторизоваться.
+											Чтобы сохранить проект, войдите в аккаунт<?= $isWarmFloor ? ' с действующей подпиской' : '' ?>.
 
 											<div style="max-width: 200px; margin: auto;">
 												<div nameId="bl_inf_regin_s" class="window_main_menu_button_reg_1 button_gradient_1">
@@ -445,7 +498,7 @@
 										</div>									
 									
 										<div class="wm_reg_13 wm_reg_border_1 wm_reg_text_1">
-											Вы авторизовались.<br><br>Теперь вам доступно сохранение и загрузка проектов. 
+											Вы авторизовались.
 										</div>									
 									
 									</div>
@@ -579,12 +632,20 @@
 									<div class="window_main_menu_content_1_h1">
 										Контакты
 									</div>								
+									<?php if ($isWarmFloor): ?>
+									<div class="shop-contacts">
+										<?= $shop['seller'] ?><br>
+										ИНН <?= $shop['inn'] ?><br>
+										<a href="mailto:<?= $shop['email'] ?>"><?= $shop['email'] ?></a>
+									</div>
+									<?php else: ?>
 									<div class="inf_contact button_gradient_1">
 										<div class="inf_contact_text">
 											otoplenie-doma-1@mail.ru
 										</div>
-									</div>		
-								</div>								
+									</div>
+									<?php endif; ?>
+								</div>
 								
 							</div>							
 						</div>
@@ -598,8 +659,15 @@
 					</div>
 				</div>			
 			</div>
-			<div class='modal_footer'>
-			</div>
+			<?php if ($isWarmFloor): ?>
+			<nav class="modal_footer shop-links" aria-label="Подписка и документы">
+				<a href="/subscription" target="_blank" rel="noopener">Подписка и тарифы</a>
+				<span>Оплачивая подписку, вы принимаете <a href="/offer" target="_blank" rel="noopener">публичную оферту</a>.</span>
+				<a href="/privacy" target="_blank" rel="noopener">Политика обработки персональных данных</a>
+			</nav>
+			<?php else: ?>
+			<div class="modal_footer"></div>
+			<?php endif; ?>
 		</div>			
 	</div>	
 </div>

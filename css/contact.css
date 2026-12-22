@@ -1,32 +1,39 @@
-
-
-
-
-
-.mess_zag { margin-top:0; font-size:13px; color:#222; }
-.mess_inp { width:100%; height:20px; overflow:hidden; margin:5px auto 0 auto; color:#666666; font-size:14px; padding:2px; border: 1px solid #ccc; }
-[contenteditable="true"].mess_inp br {display:none;}
-.mess_text {width:100%; min-height:200px; overflow:hidden; margin:5px auto 0 auto; color:#666666; font-size:14px; padding:2px; border: 1px solid #ccc;}
-
-.erro  { width:250px; margin:10px auto; text-align:center; font-size:14px; color:#ff0000; }
-.infor { display:none; max-width:450px; margin:100px auto; padding:40px 20px; text-align:center; font-size:24px; color:#222; border:1px solid #e6e4e4; box-shadow:1px 1px 3px #ddd; }
-
-.butt_enter { width:150px; margin:30px auto; padding:8px 0; text-align:center; font-size:14px; color:#fff; background:#2861c9; cursor:pointer;}
-.butt_enter:hover { background:#ea7f29; }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+.contact-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+    gap: var(--panel-gap);
+    align-items: start;
+}
+.contact-layout img { display: block; width: min(86%, 340px); height: auto; margin: 24px auto 0; }
+.contact-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.contact-form[hidden], .contact-status:empty { display: none; }
+.contact-form h2, .contact-message, .contact-actions, .contact-form noscript { grid-column: 1 / -1; }
+.contact-form h2 { margin-bottom: 0; }
+.contact-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 20px; }
+.site .contact-form .site-action { font: inherit; font-weight: bold; margin-top: 0; border: 0; cursor: pointer; }
+.site .contact-form .site-action:disabled { opacity: .65; cursor: wait; }
+.contact-form label { display: block; font-size: 16px; font-weight: bold; color: var(--ink); margin-bottom: 6px; }
+.contact-form input, .contact-form textarea {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    padding: 9px 12px;
+    border: 1px solid #aac3d9;
+    border-radius: 6px;
+    background: white;
+    font: inherit;
+    color: inherit;
+}
+.contact-form textarea { min-height: 184px; resize: vertical; }
+.contact-form :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.contact-form [aria-invalid="true"] { border-color: #a53418; }
+.contact-error { font-size: 14px; color: #a53418; }
+.contact-status { flex: 1 1 210px; color: #a53418; }
+.site-action[aria-busy="true"] + .contact-status { color: var(--blue); }
+@media (max-width: 990px) {
+    .contact-layout { grid-template-columns: minmax(0, 1fr); max-width: 680px; }
+    .contact-layout img { display: none; }
+}
+@media (max-width: 580px) {
+    .contact-form { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+}

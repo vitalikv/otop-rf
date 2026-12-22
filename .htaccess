@@ -7,6 +7,11 @@ Options -Indexes
 
 RewriteEngine On
 
+# Справочные материалы в docs/ доступны только через файловую систему.
+RewriteRule ^docs(?:/|$) - [F,NC,L]
+
+# Старые адреса комментариев не должны вызывать PHP даже при обновлении сайта поверх старых файлов.
+RewriteRule ^(?:upr/comm|admin/page/comm\.php|(?:admin/)?page/components/comment)(?:/|$) - [G,NC,L]
 
 RewriteRule ^gl/foundation_1$ gl/index.php
 RewriteRule ^calculator/warm_floor$ gl/index.php

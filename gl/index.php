@@ -1,5 +1,8 @@
-<? require_once("include/bd.php");  ?>
-<?php $vrs = '=29' ?>
+<?php
+require_once __DIR__.'/include/bd.php';
+require_once __DIR__.'/../include/assets.php';
+$vrs = '=29';
+?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -10,8 +13,9 @@
 	<meta http-equiv="X-UA-Compatible" content="ie=edge">
 	<title><?=$title?></title>
 	<meta name="description" content="<?=$description?>" />
-	<link rel="stylesheet" href="<?=$path?>css/style.css?<?=$vrs?>"> 
-	<link rel="stylesheet" href="<?=$path?>css/toggle.css?<?=$vrs?>">
+	<link rel="stylesheet" href="<?= siteAssetUrl($path.'css/style.css') ?>">
+	<link rel="stylesheet" href="<?= siteAssetUrl($path.'css/toggle.css') ?>">
+	<script defer src="<?= siteAssetUrl('/js/cookie-notice.js') ?>" data-editor></script>
 </head>
 
 <? require_once("../include/metrikaYa.php"); ?>
@@ -27,14 +31,14 @@
 	
 			
 	
-    <script src="<?=$path?>js/three.min.js"></script>
-    <script src="<?=$path?>js/jquery.js"></script>
-    <script src="<?=$path?>js/ThreeCSG.js"></script>       
-	<script src="<?=$path?>js/OBJLoader.js"></script>
-	<script src="<?=$path?>js/MTLLoader.js"></script>   
+    <script src="<?= siteAssetUrl($path.'js/three.min.js') ?>"></script>
+    <script src="<?= siteAssetUrl($path.'js/jquery.js') ?>"></script>
+    <script src="<?= siteAssetUrl($path.'js/ThreeCSG.js') ?>"></script>
+	<script src="<?= siteAssetUrl($path.'js/OBJLoader.js') ?>"></script>
+	<script src="<?= siteAssetUrl($path.'js/MTLLoader.js') ?>"></script>
 	
-	<script src="<?=$path?>js/loader/inflate.min.js"></script>
-	<script src="<?=$path?>js/loader/FBXLoader.js"></script>
+	<script src="<?= siteAssetUrl($path.'js/loader/inflate.min.js') ?>"></script>
+	<script src="<?= siteAssetUrl($path.'js/loader/FBXLoader.js') ?>"></script>
 	
 	
 	<? require_once("include/top_1.php"); ?>
@@ -55,7 +59,7 @@
 	</noindex>
 	
 	
-	<script src="<?=$path?>tw5.js?<?=$vrs?>"></script>	
+	<script src="<?= siteAssetUrl($path.'tw5.js') ?>"></script>
 
 </body>
 

@@ -48,8 +48,6 @@ if ($u[2]=='page_add'||$u[2]=='page_upd') { $met_1 = 'page'; $opisan_2 = 'page';
 <div class="menu_gl">page</div>
 <a href="/upr/videos_new">Добавить страницу</a>
 <a href="/upr/videos_staty">Статьи к page</a>
-<div class="menu_gl">comment</div>
-<a href="/upr/comm">Комменты</a>
 <div class="menu_gl">staty</div>
 <a href="/upr/staty_add">Добавит статью</a>
 <a href="/upr/staty_upd">Редактор статьи</a>

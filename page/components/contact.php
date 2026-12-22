@@ -1,51 +1,83 @@
-<?
+<?php
+ini_set('display_errors', '0');
+require_once __DIR__.'/../../include/contact-rate-limit.php';
 
-$name = $_POST['name'];
-$mail = $_POST['mail'];  
-$text = $_POST['text'];
+header('Content-Type: application/json; charset=utf-8');
+header('Cache-Control: no-store');
 
-
-$name = work_text($name);
-$name = preg_replace('|<.+>|isU','',$name);
-
-$mail = work_text($mail);
-$mail = preg_replace('|<.+>|isU','',$mail);
-
-if (!preg_match("|[а-я]+|i", $text)) { $text = '';}
-$text = work_text($text);
-
-function work_text($text){
-$text = trim($text);
-$text = preg_replace('|&nbsp;|i', '', $text); 
-$text = preg_replace('|\s{2,}|isU','',$text);
-// если текст вставлен из Word, то удаляются все теги
-if (preg_match('/class="?Mso|style="[^"]*\bmso-|style=\'[^\'\']*\bmso-|w:WordDocument/', $text)) {
-$text = preg_replace('|<br>|isU','[br]',$text);
-$text = preg_replace('|<\/p>|isU','[br]',$text);
-$text = preg_replace('|\n|isU',' ',$text);
-$text = preg_replace('|<!--[\s\S]+-->|isU','',$text);
-$text = preg_replace('|<.+>|isU','',$text);
-$text = preg_replace('|\[br\]|isU','<br>',$text);
-}
-return $text;
+function contactResponse(int $status, string $message, array $errors = []): void
+{
+    http_response_code($status);
+    echo json_encode(['ok' => $status === 200, 'message' => $message, 'errors' => $errors], JSON_UNESCAPED_UNICODE);
+    exit;
 }
 
+function contactField(string $key): string
+{
+    $value = $_POST[$key] ?? '';
+    return is_string($value) ? $value : '';
+}
 
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+    header('Allow: POST');
+    contactResponse(405, 'Используйте форму обратной связи.');
+}
+if (($_SERVER['HTTP_SEC_FETCH_SITE'] ?? '') === 'cross-site' || ($_POST['website'] ?? '') !== '') {
+    contactResponse(403, 'Не удалось отправить сообщение. Проверьте форму и попробуйте ещё раз.');
+}
+if (($_SERVER['CONTENT_LENGTH'] ?? 0) > 65536) {
+    contactResponse(413, 'Слишком большой объём данных. Сократите сообщение.');
+}
 
-$mail_form = "Content-type:text/html; Charset=utf-8\r\nFrom:mess@otoplenie.ru";
-$email = '9455469@mail.ru';
-$tema = "Сообщение с сайта ОТОПЛЕНИЕ";
-$mess = $name.'<br>'.$mail.'<br><br>'.$text;
-mail($email, $tema, $mess, $mail_form);
+$name = trim(contactField('name'), " \t");
+$mail = trim(contactField('mail'), " \t");
+$text = str_replace(["\r\n", "\r"], "\n", contactField('text'));
+$errors = [];
+if (!preg_match('/\A[^\p{C}]{1,100}\z/u', $name) || !preg_match('/\p{L}/u', $name)) {
+    $errors['name'] = 'Укажите ваше имя длиной до 100 символов.';
+}
+if (strlen($mail) > 254 || preg_match('/[\x00-\x20\x7f]/', $mail) || !filter_var($mail, FILTER_VALIDATE_EMAIL)) {
+    $errors['mail'] = 'Укажите корректный адрес электронной почты.';
+}
+if (!preg_match('/\A.{1,5000}\z/us', $text) || !preg_match('/[^\p{Z}\p{C}]/u', $text)) {
+    $errors['text'] = 'Напишите сообщение длиной до 5000 символов.';
+}
+if ($errors) {
+    contactResponse(422, 'Проверьте заполнение полей.', $errors);
+}
 
+// Получатель формы задаётся отдельно от публичного адреса поддержки.
+$recipient = '9455469@mail.ru';
+$subject = '=?UTF-8?B?'.base64_encode('С сайта «Отопление»').'?=';
+$headers = implode("\r\n", [
+    'From: mess@otoplenie.ru',
+    'Reply-To: '.$mail,
+    'MIME-Version: 1.0',
+    'Content-Type: text/plain; charset=UTF-8',
+    'Content-Transfer-Encoding: base64',
+]);
+$body = "Имя: ".$name."\r\nEmail: ".$mail."\r\n\r\n".str_replace("\n", "\r\n", $text);
+$fingerprint = hash('sha256', $body);
 
-echo 'Спасибо!<br><br> Мы приняли ваше сообщение.';
+$sent = false;
+try {
+    $retryAfter = contactRetryAfter($fingerprint);
+    if ($retryAfter > 0) {
+        header('Retry-After: '.$retryAfter);
+        contactResponse(429, 'Слишком частые отправки. Повторить можно через '.$retryAfter.' сек.');
+    }
 
+    try {
+        $sent = mail($recipient, $subject, chunk_split(base64_encode($body), 68), $headers);
+    } finally {
+        if (!$sent) contactRetryAfter($fingerprint, true);
+    }
+} catch (Throwable $e) {
+    error_log('[contact] '.get_class($e).' in '.basename($e->getFile()).' at line '.$e->getLine());
+}
 
-
-?>
-
-
-
-
-
+if (!$sent) {
+    error_log('[contact] Message was not sent');
+    contactResponse(503, 'Не удалось отправить сообщение. Попробуйте позже или напишите нам на электронную почту.');
+}
+contactResponse(200, 'Ваше сообщение отправлено.');

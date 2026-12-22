@@ -1,25 +1,4 @@
-
-
-<script>
-$(document).ready(function(){				
-
-<?// статьи ?>
-$('[id_cont_h2]').click(function(){ 
-var id = $(this).attr("id_cont_h2");	
-if( $('[id_cont_text="'+id+'"]').is(":hidden")) {
-$('[id_cont_text]').css({"display":"none"});
-$('[id_cont_text="'+id+'"]').css({"display":"block"});
-}
-else { $('[id_cont_text="'+id+'"]').css({"display":"none"}); }
-});
-<?// статьи ?>
-
-
-});
-</script>
-
-
-<? if ($_COOKIE['ad_panel']=='yes') {?>
+<? if ($videoEditor) {?>
 <script>
 $(document).ready(function(){				
 
@@ -59,10 +38,10 @@ $('[pl_info]').html(data);
 
 
 <div class="infotext">
-
+<div class="video-lesson site-panel">
 
 <? // редактор ?>
-<? if ($_COOKIE['ad_panel']=='yes') {?>
+<? if ($videoEditor) {?>
 title<div p_title="" class="pl_inp" contenteditable="true" spellcheck="true"><?=$cont['title']?></div>
 h1<div p_h1="" class="pl_inp" contenteditable="true" spellcheck="true"><?=$cont['h1']?></div> 
 desc<div p_descr="" class="pl_opis" contenteditable="true" spellcheck="true"><?=$cont['descr']?></div>
@@ -85,97 +64,31 @@ youtube<div p_youtube="" class="pl_inp" contenteditable="true" spellcheck="true"
 
 <? } ?>
 
-
-<? if(1==2){ ?>
-<!-- otop_p_top_2 -->
-<div class="ads_top">
-<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5657772487610973" data-ad-slot="9912228641" data-ad-format="auto"></ins>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-</div>
-<!-- otop_p_top_2 -->
-<? } ?>
-
-
 <? // видео ?>
 <div class="v_youtube">
-<iframe width="100%" height="100%" src="//www.youtube.com/<?=$cont['youtube']?>" frameborder="0" allowfullscreen></iframe>
+<iframe title="Видеоурок" width="100%" height="100%" src="//www.youtube.com/<?=$cont['youtube']?>" frameborder="0" allowfullscreen></iframe>
 </div>
 <? // видео ?>
-
-
-
-
-<? // eng-plan ?>
-<div class="ads_370x320">
-	<a href="https://engineering-plan.ru/" class="engineering_1" target="_blank">
-		<img src="/img/staty/prev/eng-plan.jpg" class="engin_img_1">
-		<div class="engin_b1">Конструктор загородного дома</div>
-	</a>
 </div>
-<? // eng-plan ?>
 
+<?php
+require __DIR__.'/../include/related.php';
 
-
-<? // ссылки ?>
-<div class="b_link">
-<?
-$sql = "SELECT p.url AS url, v.title AS title
-FROM content_videos v
-INNER JOIN page AS p on p.id_url = v.id_url 
-ORDER BY RAND() LIMIT 6";
-$r = $db->query($sql);
-$link = $r->fetchAll(PDO::FETCH_ASSOC);
-
-foreach ($link as $p) {?>
-<a href="<?=$p['url']?>" class="b_link_a">
-<img src="/img/link<?=$p['url']?>.jpg">
-<div class="b_link_t"><?=$p['title']?></div>
-</a>
-<?}?>
-</div>
-<? // ссылки ?>
-
-
-
-
-<? // статьи (проверяем, есть ли статьи)?>
-<?
-$sql = "SELECT id_cont, h2, content FROM content_videos_st WHERE id_url_cont={$page['id_url']}";
-$r = $db->query($sql);
-$link = $r->fetchAll(PDO::FETCH_ASSOC);
-
-if(!empty($link[0]['h2'])){ $nm_com = 'class="b_comment_1"'; }
-else { $nm_com = 'class="b_comment_2"'; }
-?>
-<? // статьи ?>
-
-
-
-
-<? // стиль ?>
-<div <?=$nm_com?>>
-<? if(!empty($link[0]['h2'])){ foreach ($link as $p) {?><div id_cont_text="<?=$p['id_cont']?>" class="bl_staty_t"><?=$p['content']?></div><?}} // статьи ?>
-<? require_once ($_SERVER['DOCUMENT_ROOT']."/page/components/comment/comment.php"); // комменты ?>
-</div>
-<? // стиль ?>
-
-
-
-<? // статьи (тайтлы)?>
-<?
-if(!empty($link[0]['h2'])){ ?>
-<div class="b_staty">
-<div class="h2_staty">Статьи</div>
-<div class="otstup1"></div>
-<? foreach ($link as $p) {?><div id_cont_h2="<?=$p['id_cont']?>" class="bl_staty"><?=$p['h2']?></div><?}?>
-</div>
-<div class="clear"></div>
-<?}?>
-<? // статьи ?>
-
-<div class="otstup6"></div>
-
-
+$sql = "SELECT h2, content FROM content_videos_st WHERE id_url_cont={$page['id_url']}";
+$articles = $db->query($sql)->fetchAll(PDO::FETCH_ASSOC);
+if (!empty($articles[0]['h2'])): ?>
+    <section class="video-articles site-panel">
+        <h2 class="section-heading">
+            <svg aria-hidden="true"><use href="/img/section-icons.svg#articles"/></svg>
+            Статьи
+        </h2>
+        <?php foreach ($articles as $article): ?>
+            <details name="video-articles">
+                <summary><?= $article['h2'] ?></summary>
+                <div><?= $article['content'] ?></div>
+            </details>
+        <?php endforeach; ?>
+    </section>
+<?php endif; ?>
 
 </div>

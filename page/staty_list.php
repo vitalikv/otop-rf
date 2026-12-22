@@ -16,7 +16,7 @@ $r = $db->query($sql);
 $st = $r->fetchAll(PDO::FETCH_ASSOC);
 ?>
 <?foreach ($st as $text) {?>
-<div class="st_list_r">
+<div class="st_list_r site-panel">
 
 <?if($text['img']!=''){?>
 <div class="st_list_b">

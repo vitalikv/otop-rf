@@ -1,5 +1,8 @@
-<? require_once("include/bd.php");  ?>
-<?php $vrs = '=123' ?>
+<?php
+require_once __DIR__.'/include/bd.php';
+require_once __DIR__.'/../include/assets.php';
+$vrs = '=123';
+?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -10,7 +13,8 @@
 	<meta http-equiv="X-UA-Compatible" content="ie=edge">
 	<title><?=$title?></title>
 	<meta name="description" content="<?=$description?>" />
-	<link rel="stylesheet" href="<?=$path?>css/style.css?<?=$vrs?>"> 
+	<link rel="stylesheet" href="<?= siteAssetUrl($path.'css/style.css') ?>">
+	<script defer src="<?= siteAssetUrl('/js/cookie-notice.js') ?>" data-editor></script>
 </head>
 
 <? require_once("../include/metrikaYa.php"); ?>
@@ -26,16 +30,16 @@
 	
 			
 	
-    <script src="<?=$path?>js/three.min.js?<?=$vrs?>"></script>
-    <script src="<?=$path?>js/jquery.js"></script>
-    <script src="<?=$path?>js/ThreeCSG.js"></script>       
+    <script src="<?= siteAssetUrl($path.'js/three.min.js') ?>"></script>
+    <script src="<?= siteAssetUrl($path.'js/jquery.js') ?>"></script>
+    <script src="<?= siteAssetUrl($path.'js/ThreeCSG.js') ?>"></script>
   
 	
-	<script src="<?=$path?>js/dp/EffectComposer.js?<?=$vrs?>"></script>
-	<script src="<?=$path?>js/dp/CopyShader.js?<?=$vrs?>"></script>
-	<script src="<?=$path?>js/dp/RenderPass.js?<?=$vrs?>"></script>
-	<script src="<?=$path?>js/dp/ShaderPass.js?<?=$vrs?>"></script>
-	<script src="<?=$path?>js/dp/OutlinePass.js?<?=$vrs?>"></script>
+	<script src="<?= siteAssetUrl($path.'js/dp/EffectComposer.js') ?>"></script>
+	<script src="<?= siteAssetUrl($path.'js/dp/CopyShader.js') ?>"></script>
+	<script src="<?= siteAssetUrl($path.'js/dp/RenderPass.js') ?>"></script>
+	<script src="<?= siteAssetUrl($path.'js/dp/ShaderPass.js') ?>"></script>
+	<script src="<?= siteAssetUrl($path.'js/dp/OutlinePass.js') ?>"></script>
 	
 
 
@@ -87,7 +91,7 @@
 	
 
 	
-	<script src="<?=$path?>test.js?<?=$vrs?>"></script> 
+	<script src="<?= siteAssetUrl($path.'test.js') ?>"></script>
 	
 
 </body>

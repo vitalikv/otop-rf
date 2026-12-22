@@ -1,7 +1,6 @@
 <script>
 $(document).ready(function(){
 
-<? // delet коммент ?>
 $(document).on('click', '[load_3d]', function () {
 $.ajax({
 type: "POST",					
@@ -12,8 +11,6 @@ $('[load_3d]').html(data);
 }
 });
 });
-<? // delet коммент ?>
-
 
 });
 </script>
@@ -25,20 +22,13 @@ $('[load_3d]').html(data);
 
 <h1><?=$cont['h1']?></h1>
 
-
-
-<!-- otop_schema_1 -->
-<div class="ads_3d_1">
-<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5657772487610973" data-ad-slot="9260811040" data-ad-format="auto"></ins>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-</div>
-<!-- otop_schema_1 -->
-
-
-
-
 <? // -------000 ?>
+<?php if (!is_dir(__DIR__.'/3d')): ?>
+<div class="model-unavailable site-panel">
+    <p>Эта 3D-модель сейчас недоступна.</p>
+    <a href="/#schemes">Посмотреть схемы отопления →</a>
+</div>
+<?php else: ?>
 <div id="frame_3d" class="frame_3d">
 
 
@@ -162,52 +152,9 @@ try {
 </script>
 
 </div>
+<?php endif; ?>
 <? // -------000 ?>
 
-
-
-
-
-
-
-<div class="line_vd"></div>
-
-
-<!-- otop_videos_362x300 -->
-<div class="ads_370x320">
-<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-<ins class="adsbygoogle" style="display:inline-block;width:362px;height:300px" data-ad-client="ca-pub-5657772487610973" data-ad-slot="7606725045"></ins>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-</div>
-<!-- otop_videos_362x300 -->
-
-
-
-<? // ссылки ?>
-<div class="b_link">
-<?
-$sql = "SELECT p.url AS url, v.title AS title
-FROM content_videos v
-INNER JOIN page AS p on p.id_url = v.id_url 
-ORDER BY RAND() LIMIT 6";
-$r = $db->query($sql);
-$link = $r->fetchAll(PDO::FETCH_ASSOC);
-
-foreach ($link as $p) {?>
-<a href="<?=$p['url']?>" class="b_link_a">
-<img src="/img/link<?=$p['url']?>.jpg">
-<div class="b_link_t"><?=$p['title']?></div>
-</a>
-<?}?>
-</div>
-<? // ссылки ?>
-
-<div>
-<div class="clear"></div>
-</div>
-
-<div class="otstup6"></div>
-
-
+<?php require __DIR__.'/../include/related.php'; ?>
 
 </div>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 330" fill="none">
+  <defs>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M14 0H0V14" stroke="#d7e6f4"/>
+    </pattern>
+    <g id="room">
+      <path d="M42 282V50H230M42 282H180" stroke="#365771" stroke-width="8"/>
+      <path d="M92 50H180" stroke="white" stroke-width="9"/>
+      <path d="M92 46H180V54H92ZM136 46V54M92 50H180" stroke="#365771" stroke-width="1.5"/>
+      <path d="M201 298V276Q201 264 189 264H72Q60 264 60 252V80Q60 68 72 68H200Q212 68 212 80V224Q212 236 200 236H100Q88 236 88 224V108Q88 96 100 96H172Q184 96 184 108V196Q184 208 172 208H128Q116 208 116 196V136Q116 124 128 124H144Q156 124 156 136V170Q156 180 149 180Q142 180 142 170V144Q142 138 136 138Q130 138 130 144V182Q130 194 142 194H158Q170 194 170 182V122Q170 110 158 110H114Q102 110 102 122V210Q102 222 114 222H186Q198 222 198 210V94Q198 82 186 82H86Q74 82 74 94V238Q74 250 86 250H203Q215 250 215 262V298" stroke="currentColor" stroke-width="3.5"/>
+    </g>
+  </defs>
+  <rect x="4" y="34" width="452" height="266" fill="url(#grid)"/>
+  <g stroke="#7d99af" stroke-width="1.2">
+    <path d="M42 38V12M230 38V12M418 38V12M35 21H106M166 21H294M354 21H425"/>
+    <path d="M37 26L47 16M225 26L235 16M413 26L423 16"/>
+    <path d="M430 50H452M430 282H452M444 44V136M444 196V288M439 55L449 45M439 287L449 277"/>
+  </g>
+  <g fill="#4a667e" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">
+    <text x="136" y="26">3,60 м</text>
+    <text x="324" y="26">3,60 м</text>
+    <text transform="translate(449 166) rotate(-90)">4,40 м</text>
+  </g>
+  <path d="M230 46V282" stroke="#365771" stroke-width="8"/>
+  <use href="#room" color="#e4702f"/>
+  <use href="#room" color="#267fc7" transform="translate(460 0) scale(-1 1)"/>
+  <rect x="188" y="296" width="84" height="20" rx="3" fill="white" stroke="#365771" stroke-width="2"/>
+  <path d="M197 306H263" stroke="#365771" stroke-width="2"/>
+  <g fill="#e4702f"><circle cx="201" cy="306" r="4"/><circle cx="215" cy="306" r="4"/></g>
+  <g fill="#267fc7"><circle cx="245" cy="306" r="4"/><circle cx="259" cy="306" r="4"/></g>
+</svg>

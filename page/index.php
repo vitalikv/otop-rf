@@ -1,642 +1,241 @@
-
-
-
-<? if(1==2){ ?>
-<!-- otop_index_2 -->
-<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5657772487610973" data-ad-slot="6726147047" data-ad-format="auto"></ins>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-<!-- otop_index_2 -->
-<? } ?>
-
-
-<? if(1==2){ ?>
-<div class="left_b">
-<div class="slid_r">
-<iframe width="100%" height="100%" src="https://www.youtube.com/embed/kFdMB4p7gbU" frameborder="0" allowfullscreen></iframe>
-</div>
-</div>
-<? } ?>
-
-<? if(1==2){ ?>
-<div class="right_b">
-<div class="right_b_1">
-<div class="right_b_1t">Сделай сам</div>
-Хотите сделать отопление загородного дома самостоятельно? <br><br>
-Сомневаетесь в выборе материала? <br><br>
-Не знаете как рассчитать мощность котла и радиаторов? <br><br>
-Какую выбрать систему, однотрубную или двухтрубную? <br><br>
-На все эти вопросы давно существуют ответы и они находятся на нашем сайте. Объем информации которую вы получите, позволит не только сконструировать систему отопления самостоятельно, но и также заниматься этим профессионально.
-</div>
-</div>
-<? } ?>
-
-
-
-
-
-<div class="clear"></div>
-
-
-
-
-<div class="left_s">
-<div class="right_b_1t">Содержание (видео уроки):</div>
-
-<div class="part">
-<div class="razd_1">Раздел: Теория</div>
-
-<div class="razd_2">
-<div class="ind_link_a">
-<img src="/img/index/teoriy/cirkulyciy.png">
-<a href="/teoriy/cirkulyciy" class="ind_link_t">Естественная / принудительная циркуляция</a>
-</div>
-
-<div class="ind_link_a">
-<img src="/img/index/teoriy/princip_raboti.png">
-<a href="/teoriy/princip_raboti" class="ind_link_t">Из чего состоит система отопления</a>
-</div>
-
-<div class="ind_link_a">
-<img src="/img/index/teoriy/od_dv_otop.png">
-<a href="/teoriy/od_dv_otop" class="ind_link_t">Однотрубная / двухтрубная система</a>
-</div>
-
-<div class="ind_link_a">
-<img src="/img/index/teoriy/bypas.png">
-<a href="/teoriy/bypas" class="ind_link_t">Что такое байпас</a>
-</div>
-
-<div class="ind_link_a">
-<img src="/img/index/teoriy/koll_otop.png">
-<a href="/teoriy/koll_otop" class="ind_link_t">Коллекторное отопление</a>
-</div>
-
-<div class="ind_link_a">
-<img src="/img/index/teoriy/kotel.png">
-<a href="/teoriy/kotel" class="ind_link_t">Выбор котла</a>
-</div>
-</div>
-
-
-<div class="razd_1">Раздел: Проектирование</div>
-
-<div class="razd_2">
-<div class="ind_link_a">
-<img src="/img/index/proekt/kotelnay.png">
-<a href="/proekt/kotelnay" class="ind_link_t">Котельная</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/proekt/uzli.png">
-<a href="/proekt/uzli" class="ind_link_t">Расположение узлов</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/proekt/radiator.png">
-<a href="/proekt/radiator" class="ind_link_t">Радиаторы</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/proekt/raschet.png">
-<a href="/proekt/raschet" class="ind_link_t">Расчет</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/proekt/normi.png">
-<a href="/proekt/normi" class="ind_link_t">Требования к котельной</a>
-</div>
-</div>
-
-
-<div class="razd_1">Раздел: Монтаж</div>
-
-<div class="razd_2">
-<div class="glavi">Однотрубная система 1 и 2 этажа <b>(металопластик)</b></div>
-
-<div class="razd_3">
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/od_1.png">
-<a href="/montag/met_pl/od_1" class="ind_link_t">Вступление</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/kotel.png">
-<a href="/montag/met_pl/kotel" class="ind_link_t">Котел</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/grup.png">
-<a href="/montag/met_pl/grup" class="ind_link_t">Группа безопасности</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/sliv.png">
-<a href="/montag/met_pl/sliv" class="ind_link_t">Узел/слива залива</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/nasos.png">
-<a href="/montag/met_pl/nasos" class="ind_link_t">Циркуляционный насос</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/bak.png">
-<a href="/montag/met_pl/bak" class="ind_link_t">Расширительный бак</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/radiator.png">
-<a href="/montag/met_pl/radiator" class="ind_link_t">Радиаторы</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/od_2.png">
-<a href="/montag/met_pl/od_2" class="ind_link_t">2 этаж</a>
-</div>
-</div>
-
-<div class="glavi">Двухтрубная система 1 и 2 этажа <b>(металопластик)</b></div>
-
-<div class="razd_3">
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/dv_1.png">
-<a href="/montag/met_pl/dv_1" class="ind_link_t">Вступление</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/kotel.png">
-<a href="/montag/met_pl/kotel" class="ind_link_t">Котел (копия однотрубной)</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/grup.png">
-<a href="/montag/met_pl/grup" class="ind_link_t">Группа безопасности (копия однотрубной)</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/sliv.png">
-<a href="/montag/met_pl/sliv" class="ind_link_t">Узел/слива залива (копия однотрубной)</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/nasos.png">
-<a href="/montag/met_pl/nasos" class="ind_link_t">Циркуляционный насос (копия однотрубной)</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/bak.png">
-<a href="/montag/met_pl/bak" class="ind_link_t">Расширительный бак (копия однотрубной)</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/dv_radiator.png">
-<a href="/montag/met_pl/dv_radiator" class="ind_link_t">Радиаторы</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/dv_2.png">
-<a href="/montag/met_pl/dv_2" class="ind_link_t">2 этаж</a>
-</div>
-</div>
-
-<div class="glavi">Металлопластиковые трубы</div>
-
-<div class="ind_link_a">
-<img src="/img/index/montag/met_pl/work.png">
-<a href="/montag/met_pl/work" class="ind_link_t">Работа с металопластиком</a>
-</div>
-</div>
-
-<br><br>
-
-<div class="razd_2">
-<div class="glavi">Однотрубная система 1 и 2 этажа <b>(полипропилен)</b></div>
-
-<div class="razd_3">
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/od_1.png">
-<a href="/montag/pl/od_1" class="ind_link_t">Вступление</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/kotel.png">
-<a href="/montag/pl/kotel" class="ind_link_t">Котел</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/grup.png">
-<a href="/montag/pl/grup" class="ind_link_t">Группа безопасности</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/sliv.png">
-<a href="/montag/pl/sliv" class="ind_link_t">Узел/слива залива</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/nasos.png">
-<a href="/montag/pl/nasos" class="ind_link_t">Циркуляционный насос</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/bak.png">
-<a href="/montag/pl/bak" class="ind_link_t">Расширительный бак</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/radiator.png">
-<a href="/montag/pl/radiator" class="ind_link_t">Радиаторы</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/od_2.png">
-<a href="/montag/pl/od_2" class="ind_link_t">2 этаж</a>
-</div>
-</div>
-
-<div class="glavi">Двухтрубная система 1 и 2 этажа <b>(полипропилен)</b></div>
-
-<div class="razd_3">
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/dv_1.png">
-<a href="/montag/pl/dv_1" class="ind_link_t">Вступление</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/kotel.png">
-<a href="/montag/pl/kotel" class="ind_link_t">Котел (копия однотрубной)</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/grup.png">
-<a href="/montag/pl/grup" class="ind_link_t">Группа безопасности (копия однотрубной)</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/sliv.png">
-<a href="/montag/pl/sliv" class="ind_link_t">Узел/слива залива (копия однотрубной)</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/nasos.png">
-<a href="/montag/pl/nasos" class="ind_link_t">Циркуляционный насос (копия однотрубной)</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/bak.png">
-<a href="/montag/pl/bak" class="ind_link_t">Расширительный бак (копия однотрубной)</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/dv_radiator.png">
-<a href="/montag/pl/dv_radiator" class="ind_link_t">Радиаторы</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/dv_2.png">
-<a href="/montag/pl/dv_2" class="ind_link_t">2 этаж</a>
-</div>
-</div>
-
-<div class="glavi">Полипропиленовые трубы</div>
-
-<div class="ind_link_a">
-<img src="/img/index/montag/pl/work.png">
-<a href="/montag/pl/work" class="ind_link_t">Работа с полипропиленом</a>
-</div>
-</div>
-
-<br><br>
-
-<div class="razd_2">
-<div class="glavi">Однотрубная система 1 и 2 этажа <b>(медь)</b></div>
-
-<div class="razd_3">
-<div class="ind_link_a">
-<img src="/img/index/montag/med/od_1.png">
-<a href="/montag/med/od_1" class="ind_link_t">Вступление</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/med/kotel.png">
-<a href="/montag/med/kotel" class="ind_link_t">Котел</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/med/grup.png">
-<a href="/montag/med/grup" class="ind_link_t">Группа безопасности</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/med/sliv.png">
-<a href="/montag/med/sliv" class="ind_link_t">Узел/слива залива</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/med/nasos.png">
-<a href="/montag/med/nasos" class="ind_link_t">Циркуляционный насос</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/med/bak.png">
-<a href="/montag/med/bak" class="ind_link_t">Расширительный бак</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/med/radiator.png">
-<a href="/montag/med/radiator" class="ind_link_t">Радиаторы</a>
+<div class="home-top">
+    <section class="site-intro site-width">
+        <div class="home-intro">
+            <h1>Отопление частного дома <span>своими руками</span></h1>
+            <p>Показываем, как рассчитать мощность отопления, выбрать котёл и радиаторы, проложить трубы и запустить систему.</p>
+            <p class="intro-experience">В видеоуроках собран опыт мастеров, которые <strong>больше 20 лет</strong> монтируют системы отопления.</p>
+            <div class="intro-links">
+                <a class="site-action" href="#lessons">К видеоурокам <span aria-hidden="true">↓</span></a>
+                <a href="#schemes">Схемы отопления</a>
+            </div>
+        </div>
+        <img src="/img/heating-house.svg" width="480" height="340" alt="Разрез дома с котлом, радиаторами и контуром тёплого пола">
+    </section>
+
+    <section class="tools site-width" aria-labelledby="tools-title">
+        <h2 id="tools-title">Программы для проектирования</h2>
+        <div class="tool-links">
+            <a href="/calculator/warm_floor">
+                <svg viewBox="0 0 40 40" aria-hidden="true">
+                    <use href="/img/section-icons.svg#warm-floor"/>
+                </svg>
+                <span>Программа <br>теплый пол
+                    <small>На этом сайте</small>
+                </span>
+            </a>
+            <a href="/redactor/heating">
+                <svg viewBox="0 0 40 40" aria-hidden="true">
+                    <path d="M5 19h30v15H5zM10 22v9m5-9v9m5-9v9m5-9v9m5-9v9M9 34v3m22-3v3M2 23h3m30 7h3"/>
+                    <path stroke="#df6922" d="M11 14c5-5-4-6 1-11m7 11c5-5-4-6 1-11m7 11c5-5-4-6 1-11"/>
+                </svg>
+                <span>Программа <br>отопление
+                    <small>На этом сайте</small>
+                </span>
+            </a>
+            <a href="https://ingplan.ru/app/warm-floor" target="_blank" rel="noopener">
+                <svg viewBox="0 0 40 40" aria-hidden="true">
+                    <path d="M15 36H4V4h16m16 16v16H22M16 11h-3q-3 0-3 3t3 3h8q3 0 3 3t-3 3h-8q-3 0-3 3t3 3h14"/>
+                    <path stroke="#df6922" d="M30 2q1 7 8 8-7 1-8 8-1-7-8-8 7-1 8-8Z"/>
+                </svg>
+                <span>Автопостроение <br>теплого пола
+                    <small>ingplan.ru <span role="img" aria-label="Откроется в новой вкладке">↗</span></small>
+                </span>
+            </a>
+            <a href="https://engineering-plan.ru/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 40 40" aria-hidden="true">
+                    <use href="/img/section-icons.svg#house"/>
+                </svg>
+                <span>Конструктор <br>загородного дома
+                    <small>engineering-plan.ru <span role="img" aria-label="Откроется в новой вкладке">↗</span></small>
+                </span>
+            </a>
+        </div>
+    </section>
+</div>
+
+<div class="home-columns site-width">
+    <section class="site-panel" id="lessons">
+        <h2 class="section-heading">
+            <svg aria-hidden="true"><use href="/img/section-icons.svg#video"/></svg>
+            Видеоуроки
+        </h2>
+        <details open>
+            <summary><h3 id="teoriy">Теория</h3></summary>
+            <a class="ind_link_t" href="/teoriy/cirkulyciy"><img src="/img/index/teoriy/cirkulyciy.png" alt="" loading="lazy">Естественная / принудительная циркуляция</a>
+            <a class="ind_link_t" href="/teoriy/princip_raboti"><img src="/img/index/teoriy/princip_raboti.png" alt="" loading="lazy">Из чего состоит система отопления</a>
+            <a class="ind_link_t" href="/teoriy/od_dv_otop"><img src="/img/index/teoriy/od_dv_otop.png" alt="" loading="lazy">Однотрубная / двухтрубная система</a>
+            <a class="ind_link_t" href="/teoriy/bypas"><img src="/img/index/teoriy/bypas.png" alt="" loading="lazy">Что такое байпас</a>
+            <a class="ind_link_t" href="/teoriy/koll_otop"><img src="/img/index/teoriy/koll_otop.png" alt="" loading="lazy">Коллекторное отопление</a>
+            <a class="ind_link_t" href="/teoriy/kotel"><img src="/img/index/teoriy/kotel.png" alt="" loading="lazy">Выбор котла</a>
+        </details>
+        <details>
+            <summary><h3 id="proekt">Проектирование</h3></summary>
+            <a class="ind_link_t" href="/proekt/kotelnay"><img src="/img/index/proekt/kotelnay.png" alt="" loading="lazy">Котельная</a>
+            <a class="ind_link_t" href="/proekt/uzli"><img src="/img/index/proekt/uzli.png" alt="" loading="lazy">Расположение узлов</a>
+            <a class="ind_link_t" href="/proekt/radiator"><img src="/img/index/proekt/radiator.png" alt="" loading="lazy">Радиаторы</a>
+            <a class="ind_link_t" href="/proekt/raschet"><img src="/img/index/proekt/raschet.png" alt="" loading="lazy">Расчет</a>
+            <a class="ind_link_t" href="/proekt/normi"><img src="/img/index/proekt/normi.png" alt="" loading="lazy">Требования к котельной</a>
+        </details>
+        <details>
+            <summary><h3 id="montag">Монтаж</h3></summary>
+            <details>
+                <summary>Однотрубная система 1 и 2 этажа <b>(металопластик)</b></summary>
+                <a class="ind_link_t" href="/montag/met_pl/od_1"><img src="/img/index/montag/met_pl/od_1.png" alt="" loading="lazy">Вступление</a>
+                <a class="ind_link_t" href="/montag/met_pl/kotel"><img src="/img/index/montag/met_pl/kotel.png" alt="" loading="lazy">Котел</a>
+                <a class="ind_link_t" href="/montag/met_pl/grup"><img src="/img/index/montag/met_pl/grup.png" alt="" loading="lazy">Группа безопасности</a>
+                <a class="ind_link_t" href="/montag/met_pl/sliv"><img src="/img/index/montag/met_pl/sliv.png" alt="" loading="lazy">Узел/слива залива</a>
+                <a class="ind_link_t" href="/montag/met_pl/nasos"><img src="/img/index/montag/met_pl/nasos.png" alt="" loading="lazy">Циркуляционный насос</a>
+                <a class="ind_link_t" href="/montag/met_pl/bak"><img src="/img/index/montag/met_pl/bak.png" alt="" loading="lazy">Расширительный бак</a>
+                <a class="ind_link_t" href="/montag/met_pl/radiator"><img src="/img/index/montag/met_pl/radiator.png" alt="" loading="lazy">Радиаторы</a>
+                <a class="ind_link_t" href="/montag/met_pl/od_2"><img src="/img/index/montag/met_pl/od_2.png" alt="" loading="lazy">2 этаж</a>
+            </details>
+            <details>
+                <summary>Двухтрубная система 1 и 2 этажа <b>(металопластик)</b></summary>
+                <a class="ind_link_t" href="/montag/met_pl/dv_1"><img src="/img/index/montag/met_pl/dv_1.png" alt="" loading="lazy">Вступление</a>
+                <a class="ind_link_t" href="/montag/met_pl/kotel"><img src="/img/index/montag/met_pl/kotel.png" alt="" loading="lazy">Котел (копия однотрубной)</a>
+                <a class="ind_link_t" href="/montag/met_pl/grup"><img src="/img/index/montag/met_pl/grup.png" alt="" loading="lazy">Группа безопасности (копия однотрубной)</a>
+                <a class="ind_link_t" href="/montag/met_pl/sliv"><img src="/img/index/montag/met_pl/sliv.png" alt="" loading="lazy">Узел/слива залива (копия однотрубной)</a>
+                <a class="ind_link_t" href="/montag/met_pl/nasos"><img src="/img/index/montag/met_pl/nasos.png" alt="" loading="lazy">Циркуляционный насос (копия однотрубной)</a>
+                <a class="ind_link_t" href="/montag/met_pl/bak"><img src="/img/index/montag/met_pl/bak.png" alt="" loading="lazy">Расширительный бак (копия однотрубной)</a>
+                <a class="ind_link_t" href="/montag/met_pl/dv_radiator"><img src="/img/index/montag/met_pl/dv_radiator.png" alt="" loading="lazy">Радиаторы</a>
+                <a class="ind_link_t" href="/montag/met_pl/dv_2"><img src="/img/index/montag/met_pl/dv_2.png" alt="" loading="lazy">2 этаж</a>
+            </details>
+            <details>
+                <summary>Металлопластиковые трубы</summary>
+                <a class="ind_link_t" href="/montag/met_pl/work"><img src="/img/index/montag/met_pl/work.png" alt="" loading="lazy">Работа с металопластиком</a>
+            </details>
+            <details>
+                <summary>Однотрубная система 1 и 2 этажа <b>(полипропилен)</b></summary>
+                <a class="ind_link_t" href="/montag/pl/od_1"><img src="/img/index/montag/pl/od_1.png" alt="" loading="lazy">Вступление</a>
+                <a class="ind_link_t" href="/montag/pl/kotel"><img src="/img/index/montag/pl/kotel.png" alt="" loading="lazy">Котел</a>
+                <a class="ind_link_t" href="/montag/pl/grup"><img src="/img/index/montag/pl/grup.png" alt="" loading="lazy">Группа безопасности</a>
+                <a class="ind_link_t" href="/montag/pl/sliv"><img src="/img/index/montag/pl/sliv.png" alt="" loading="lazy">Узел/слива залива</a>
+                <a class="ind_link_t" href="/montag/pl/nasos"><img src="/img/index/montag/pl/nasos.png" alt="" loading="lazy">Циркуляционный насос</a>
+                <a class="ind_link_t" href="/montag/pl/bak"><img src="/img/index/montag/pl/bak.png" alt="" loading="lazy">Расширительный бак</a>
+                <a class="ind_link_t" href="/montag/pl/radiator"><img src="/img/index/montag/pl/radiator.png" alt="" loading="lazy">Радиаторы</a>
+                <a class="ind_link_t" href="/montag/pl/od_2"><img src="/img/index/montag/pl/od_2.png" alt="" loading="lazy">2 этаж</a>
+            </details>
+            <details>
+                <summary>Двухтрубная система 1 и 2 этажа <b>(полипропилен)</b></summary>
+                <a class="ind_link_t" href="/montag/pl/dv_1"><img src="/img/index/montag/pl/dv_1.png" alt="" loading="lazy">Вступление</a>
+                <a class="ind_link_t" href="/montag/pl/kotel"><img src="/img/index/montag/pl/kotel.png" alt="" loading="lazy">Котел (копия однотрубной)</a>
+                <a class="ind_link_t" href="/montag/pl/grup"><img src="/img/index/montag/pl/grup.png" alt="" loading="lazy">Группа безопасности (копия однотрубной)</a>
+                <a class="ind_link_t" href="/montag/pl/sliv"><img src="/img/index/montag/pl/sliv.png" alt="" loading="lazy">Узел/слива залива (копия однотрубной)</a>
+                <a class="ind_link_t" href="/montag/pl/nasos"><img src="/img/index/montag/pl/nasos.png" alt="" loading="lazy">Циркуляционный насос (копия однотрубной)</a>
+                <a class="ind_link_t" href="/montag/pl/bak"><img src="/img/index/montag/pl/bak.png" alt="" loading="lazy">Расширительный бак (копия однотрубной)</a>
+                <a class="ind_link_t" href="/montag/pl/dv_radiator"><img src="/img/index/montag/pl/dv_radiator.png" alt="" loading="lazy">Радиаторы</a>
+                <a class="ind_link_t" href="/montag/pl/dv_2"><img src="/img/index/montag/pl/dv_2.png" alt="" loading="lazy">2 этаж</a>
+            </details>
+            <details>
+                <summary>Полипропиленовые трубы</summary>
+                <a class="ind_link_t" href="/montag/pl/work"><img src="/img/index/montag/pl/work.png" alt="" loading="lazy">Работа с полипропиленом</a>
+            </details>
+            <details>
+                <summary>Однотрубная система 1 и 2 этажа <b>(медь)</b></summary>
+                <a class="ind_link_t" href="/montag/med/od_1"><img src="/img/index/montag/med/od_1.png" alt="" loading="lazy">Вступление</a>
+                <a class="ind_link_t" href="/montag/med/kotel"><img src="/img/index/montag/med/kotel.png" alt="" loading="lazy">Котел</a>
+                <a class="ind_link_t" href="/montag/med/grup"><img src="/img/index/montag/med/grup.png" alt="" loading="lazy">Группа безопасности</a>
+                <a class="ind_link_t" href="/montag/med/sliv"><img src="/img/index/montag/med/sliv.png" alt="" loading="lazy">Узел/слива залива</a>
+                <a class="ind_link_t" href="/montag/med/nasos"><img src="/img/index/montag/med/nasos.png" alt="" loading="lazy">Циркуляционный насос</a>
+                <a class="ind_link_t" href="/montag/med/bak"><img src="/img/index/montag/med/bak.png" alt="" loading="lazy">Расширительный бак</a>
+                <a class="ind_link_t" href="/montag/med/radiator"><img src="/img/index/montag/med/radiator.png" alt="" loading="lazy">Радиаторы</a>
+                <a class="ind_link_t" href="/montag/med/od_2"><img src="/img/index/montag/med/od_2.png" alt="" loading="lazy">2 этаж</a>
+            </details>
+            <details>
+                <summary>Двухтрубная система 1 и 2 этажа <b>(медь)</b></summary>
+                <a class="ind_link_t" href="/montag/med/dv_1"><img src="/img/index/montag/med/dv_1.png" alt="" loading="lazy">Вступление</a>
+                <a class="ind_link_t" href="/montag/med/kotel"><img src="/img/index/montag/med/kotel.png" alt="" loading="lazy">Котел (копия однотрубной)</a>
+                <a class="ind_link_t" href="/montag/med/grup"><img src="/img/index/montag/med/grup.png" alt="" loading="lazy">Группа безопасности (копия однотрубной)</a>
+                <a class="ind_link_t" href="/montag/med/sliv"><img src="/img/index/montag/med/sliv.png" alt="" loading="lazy">Узел/слива залива (копия однотрубной)</a>
+                <a class="ind_link_t" href="/montag/med/nasos"><img src="/img/index/montag/med/nasos.png" alt="" loading="lazy">Циркуляционный насос (копия однотрубной)</a>
+                <a class="ind_link_t" href="/montag/med/bak"><img src="/img/index/montag/med/bak.png" alt="" loading="lazy">Расширительный бак (копия однотрубной)</a>
+                <a class="ind_link_t" href="/montag/med/dv_radiator"><img src="/img/index/montag/med/dv_radiator.png" alt="" loading="lazy">Радиаторы</a>
+                <a class="ind_link_t" href="/montag/med/dv_2"><img src="/img/index/montag/med/dv_2.png" alt="" loading="lazy">2 этаж</a>
+            </details>
+            <details>
+                <summary>Медные трубы</summary>
+                <a class="ind_link_t" href="/montag/med/work"><img src="/img/index/montag/med/work.png" alt="" loading="lazy">Работа с медью</a>
+            </details>
+            <details>
+                <summary><b>Водяной пол</b></summary>
+                <a class="ind_link_t" href="/montag/pol/tepliy_pol"><img src="/img/index/montag/pol/tepliy_pol.png" alt="" loading="lazy">Теплый пол</a>
+                <a class="ind_link_t" href="/montag/pol/montag_tepliy_pol"><img src="/img/index/montag/pol/montag_tepliy_pol.png" alt="" loading="lazy">Монтаж теплого пола</a>
+                <a class="ind_link_t" href="/montag/pol/kolletornoe_otoplenie"><img src="/img/index/montag/pol/kolletornoe_otoplenie.png" alt="" loading="lazy">Коллекторное отопление</a>
+                <a class="ind_link_t" href="/montag/pol/kollektr"><img src="/img/index/montag/pol/kollektr.png" alt="" loading="lazy">Распределительный коллектор</a>
+                <a class="ind_link_t" href="/montag/pol/servoprivod"><img src="/img/index/montag/pol/servoprivod.png" alt="" loading="lazy">Сервопривод</a>
+                <a class="ind_link_t" href="/montag/pol/programmator"><img src="/img/index/montag/pol/programmator.png" alt="" loading="lazy">Программатор</a>
+                <a class="ind_link_t" href="/montag/pol/met_pl"><img src="/img/index/montag/pol/met_pl.png" alt="" loading="lazy">Работа с металлопластиком</a>
+            </details>
+            <details>
+                <summary><b>Обвязка котельной</b></summary>
+                <a class="ind_link_t" href="/montag/obvyzka/kotel_gaz"><img src="/img/index/montag/obvyzka/kotel_gaz.png" alt="" loading="lazy">Газовый котел</a>
+                <a class="ind_link_t" href="/montag/obvyzka/kotel_dizel"><img src="/img/index/montag/obvyzka/kotel_dizel.png" alt="" loading="lazy">Дизельный котел</a>
+                <a class="ind_link_t" href="/montag/obvyzka/kotel_el"><img src="/img/index/montag/obvyzka/kotel_el.png" alt="" loading="lazy">Электрический котел</a>
+                <a class="ind_link_t" href="/montag/obvyzka/kotel_tv"><img src="/img/index/montag/obvyzka/kotel_tv.png" alt="" loading="lazy">Твердотопливный котел</a>
+                <a class="ind_link_t" href="/montag/obvyzka/fitingi"><img src="/img/index/montag/obvyzka/fitingi.png" alt="" loading="lazy">Фитинги</a>
+                <a class="ind_link_t" href="/montag/obvyzka/len"><img src="/img/index/montag/obvyzka/len.png" alt="" loading="lazy">Герметизация соединений</a>
+                <a class="ind_link_t" href="/montag/obvyzka/grup_b"><img src="/img/index/montag/obvyzka/grup_b.png" alt="" loading="lazy">Группа безопасности</a>
+                <a class="ind_link_t" href="/montag/obvyzka/bak"><img src="/img/index/montag/obvyzka/bak.png" alt="" loading="lazy">Расширительный бак</a>
+                <a class="ind_link_t" href="/montag/obvyzka/nasos"><img src="/img/index/montag/obvyzka/nasos.png" alt="" loading="lazy">Насос и фильтр</a>
+                <a class="ind_link_t" href="/montag/obvyzka/nasos_vkl"><img src="/img/index/montag/obvyzka/nasos_vkl.png" alt="" loading="lazy">Подключение насоса</a>
+                <a class="ind_link_t" href="/montag/obvyzka/dimohod"><img src="/img/index/montag/obvyzka/dimohod.png" alt="" loading="lazy">Дымоход</a>
+                <a class="ind_link_t" href="/montag/obvyzka/preobrazovatel"><img src="/img/index/montag/obvyzka/preobrazovatel.png" alt="" loading="lazy">Преобразователь</a>
+            </details>
+            <details>
+                <summary><b>Радиаторы</b></summary>
+                <a class="ind_link_t" href="/montag/radiator/niz_podkluchenie"><img src="/img/index/montag/radiator/niz_podkluchenie.png" alt="" loading="lazy">Сборка алюминиевого радиатора нижнее подключение</a>
+                <a class="ind_link_t" href="/montag/radiator/verh_podkluchenie"><img src="/img/index/montag/radiator/verh_podkluchenie.png" alt="" loading="lazy">Сборка алюминиевого радиатора верхнее подключение</a>
+                <a class="ind_link_t" href="/montag/radiator/ustanovka"><img src="/img/index/montag/radiator/ustanovka.png" alt="" loading="lazy">Вешаем радиатор</a>
+            </details>
+        </details>
+        <details>
+            <summary><h3 id="zapusk">Запуск</h3></summary>
+            <a class="ind_link_t" href="/zapusk/zaliv_teplonos"><img src="/img/index/zapusk/zaliv_teplonos.png" alt="" loading="lazy">Заливка теплоносителя</a>
+            <a class="ind_link_t" href="/zapusk/zaliv_teplonos_2"><img src="/img/index/zapusk/zaliv_teplonos_2.png" alt="" loading="lazy">Заливка теплоносителя насосом</a>
+            <a class="ind_link_t" href="/zapusk/vozduh_nasos"><img src="/img/index/zapusk/vozduh_nasos.png" alt="" loading="lazy">Стравливаем воздух с насоса</a>
+            <a class="ind_link_t" href="/zapusk/kotel"><img src="/img/index/zapusk/kotel.png" alt="" loading="lazy">Запуск котла</a>
+            <a class="ind_link_t" href="/zapusk/vozduh_radiator"><img src="/img/index/zapusk/vozduh_radiator.png" alt="" loading="lazy">Стравливаем воздух с радиаторов</a>
+            <a class="ind_link_t" href="/zapusk/utechki"><img src="/img/index/zapusk/utechki.png" alt="" loading="lazy">Проверка утечек</a>
+            <a class="ind_link_t" href="/zapusk/dachik"><img src="/img/index/zapusk/dachik.png" alt="" loading="lazy">Датчик температуры</a>
+        </details>
+    </section>
+
+    <section class="latest-articles site-panel">
+        <h2 class="section-heading">
+            <svg aria-hidden="true"><use href="/img/section-icons.svg#articles"/></svg>
+            Статьи
+        </h2>
+        <?php
+        $sql = "SELECT p.url, c.title, c.img FROM content_page c
+                INNER JOIN page AS p ON p.id_url = c.id_url
+                WHERE shablon = 'staty' ORDER BY id DESC LIMIT 15";
+        foreach ($db->query($sql) as $text): ?>
+            <a href="<?= htmlspecialchars($text['url'], ENT_QUOTES, 'UTF-8') ?>">
+                <?php if (!empty($text['img'])): ?>
+                    <img src="<?= htmlspecialchars($text['img'], ENT_QUOTES, 'UTF-8') ?>" width="88" height="66" loading="lazy" alt="">
+                <?php endif; ?>
+                <?= htmlspecialchars($text['title'], ENT_QUOTES, 'UTF-8', false) ?>
+            </a>
+        <?php endforeach; ?>
+        <a class="all-articles" href="/staty">Все статьи →</a>
+    </section>
+
+    <aside class="home-aside">
+        <section class="site-panel" id="schemes">
+            <h2 class="section-heading">
+                <svg aria-hidden="true"><use href="/img/section-icons.svg#schemes"/></svg>
+                Схемы
+            </h2>
+            <?php
+            $sql = "SELECT p.url, c.h1, c.img FROM content_page c
+                    INNER JOIN page AS p ON p.id_url = c.id_url
+                    WHERE shablon = 'schema' ORDER BY id DESC";
+            foreach ($db->query($sql) as $text): ?>
+                <a class="schema-link" href="<?= $text['url'] ?>">
+                    <img src="<?= $text['img'] ?>" loading="lazy" alt="">
+                    <?= $text['h1'] ?>
+                </a>
+            <?php endforeach; ?>
+        </section>
+    </aside>
 </div>
-<div class="ind_link_a">
-<img src="/img/index/montag/med/od_2.png">
-<a href="/montag/med/od_2" class="ind_link_t">2 этаж</a>
-</div>
-</div>
-
-<div class="glavi">Двухтрубная система 1 и 2 этажа <b>(медь)</b></div>
-
-<div class="razd_3">
-<div class="ind_link_a">
-<img src="/img/index/montag/med/dv_1.png">
-<a href="/montag/med/dv_1" class="ind_link_t">Вступление</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/med/kotel.png">
-<a href="/montag/med/kotel" class="ind_link_t">Котел (копия однотрубной)</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/med/grup.png">
-<a href="/montag/med/grup" class="ind_link_t">Группа безопасности (копия однотрубной)</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/med/sliv.png">
-<a href="/montag/med/sliv" class="ind_link_t">Узел/слива залива (копия однотрубной)</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/med/nasos.png">
-<a href="/montag/med/nasos" class="ind_link_t">Циркуляционный насос (копия однотрубной)</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/med/bak.png">
-<a href="/montag/med/bak" class="ind_link_t">Расширительный бак (копия однотрубной)</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/med/dv_radiator.png">
-<a href="/montag/med/dv_radiator" class="ind_link_t">Радиаторы</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/med/dv_2.png">
-<a href="/montag/med/dv_2" class="ind_link_t">2 этаж</a>
-</div>
-</div>
-
-<div class="glavi">Медные трубы</div>
-
-<div class="ind_link_a">
-<img src="/img/index/montag/med/work.png">
-<a href="/montag/med/work" class="ind_link_t">Работа с медью</a>
-</div>
-</div>
-
-<br><br>
-
-<div class="glavi"><b>Водяной пол</b></div>
-<div class="razd_2">
-<div class="ind_link_a">
-<img src="/img/index/montag/pol/tepliy_pol.png">
-<a href="/montag/pol/tepliy_pol" class="ind_link_t">Теплый пол</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pol/montag_tepliy_pol.png">
-<a href="/montag/pol/montag_tepliy_pol" class="ind_link_t">Монтаж теплого пола</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pol/kolletornoe_otoplenie.png">
-<a href="/montag/pol/kolletornoe_otoplenie" class="ind_link_t">Коллекторное отопление</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pol/kollektr.png">
-<a href="/montag/pol/kollektr" class="ind_link_t">Распределительный коллектор</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pol/servoprivod.png">
-<a href="/montag/pol/servoprivod" class="ind_link_t">Сервопривод</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pol/programmator.png">
-<a href="/montag/pol/programmator" class="ind_link_t">Программатор</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/pol/met_pl.png">
-<a href="/montag/pol/met_pl" class="ind_link_t">Работа с металлопластиком</a>
-</div>
-</div>
-
-<div class="glavi"><b>Обвязка котельной</b></div>
-<div class="razd_2">
-<div class="ind_link_a">
-<img src="/img/index/montag/obvyzka/kotel_gaz.png">
-<a href="/montag/obvyzka/kotel_gaz" class="ind_link_t">Газовый котел</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/obvyzka/kotel_dizel.png">
-<a href="/montag/obvyzka/kotel_dizel" class="ind_link_t">Дизельный котел</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/obvyzka/kotel_el.png">
-<a href="/montag/obvyzka/kotel_el" class="ind_link_t">Электрический котел</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/obvyzka/kotel_tv.png">
-<a href="/montag/obvyzka/kotel_tv" class="ind_link_t">Твердотопливный котел</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/obvyzka/fitingi.png">
-<a href="/montag/obvyzka/fitingi" class="ind_link_t">Фитинги</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/obvyzka/len.png">
-<a href="/montag/obvyzka/len" class="ind_link_t">Герметизация соединений</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/obvyzka/grup_b.png">
-<a href="/montag/obvyzka/grup_b" class="ind_link_t">Группа безопасности</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/obvyzka/bak.png">
-<a href="/montag/obvyzka/bak" class="ind_link_t">Расширительный бак</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/obvyzka/nasos.png">
-<a href="/montag/obvyzka/nasos" class="ind_link_t">Насос и фильтр</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/obvyzka/nasos_vkl.png">
-<a href="/montag/obvyzka/nasos_vkl" class="ind_link_t">Подключение насоса</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/obvyzka/dimohod.png">
-<a href="/montag/obvyzka/dimohod" class="ind_link_t">Дымоход</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/obvyzka/preobrazovatel.png">
-<a href="/montag/obvyzka/preobrazovatel" class="ind_link_t">Преобразователь</a>
-</div>
-</div>
-
-
-<div class="glavi"><b>Радиаторы</b></div>
-<div class="razd_2">
-<div class="ind_link_a">
-<img src="/img/index/montag/radiator/niz_podkluchenie.png">
-<a href="/montag/radiator/niz_podkluchenie" class="ind_link_t">Сборка алюминиевого радиатора нижнее подключение</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/radiator/verh_podkluchenie.png">
-<a href="/montag/radiator/verh_podkluchenie" class="ind_link_t">Сборка алюминиевого радиатора верхнее подключение</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/montag/radiator/ustanovka.png">
-<a href="/montag/radiator/ustanovka" class="ind_link_t">Вешаем радиатор</a>
-</div>
-</div>
-
-
-
-<div class="razd_1">Раздел: Запуск</div>
-
-<div class="razd_2">
-<div class="ind_link_a">
-<img src="/img/index/zapusk/zaliv_teplonos.png">
-<a href="/zapusk/zaliv_teplonos" class="ind_link_t">Заливка теплоносителя</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/zapusk/zaliv_teplonos_2.png">
-<a href="/zapusk/zaliv_teplonos_2" class="ind_link_t">Заливка теплоносителя насосом</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/zapusk/vozduh_nasos.png">
-<a href="/zapusk/vozduh_nasos" class="ind_link_t">Стравливаем воздух с насоса</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/zapusk/kotel.png">
-<a href="/zapusk/kotel" class="ind_link_t">Запуск котла</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/zapusk/vozduh_radiator.png">
-<a href="/zapusk/vozduh_radiator" class="ind_link_t">Стравливаем воздух с радиаторов</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/zapusk/utechki.png">
-<a href="/zapusk/utechki" class="ind_link_t">Проверка утечек</a>
-</div>
-<div class="ind_link_a">
-<img src="/img/index/zapusk/dachik.png">
-<a href="/zapusk/dachik" class="ind_link_t">Датчик температуры</a>
-</div>
-</div>
-<div class="clear"></div>
-
-
-</div>
-
-<? if(1==2){ ?>
-<!-- otop_index_3 -->
-<div class="ads_ind_3">
-<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-<ins class="adsbygoogle" style="display:inline-block;width:336px;height:280px" data-ad-client="ca-pub-5657772487610973" data-ad-slot="5109813049"></ins>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-</div>
-<!-- otop_index_3 -->
-<? } ?>
-
-</div>
-
-
-<div class="right_b2">
-
-<? // warm_floor ---- ?>
-<div class="right_b_1">
-	<a href="/calculator/warm_floor" class="ind_links">
-		<div class="right_b_1t">Программа<br>теплый пол</div>
-
-		<div class="schem_ln">
-			<img src="/img/staty/prev/10.jpg">
-		</div>
-	</a>
-</div>
-<? // warm_floor ---- ?>
-
-<? // otop ?>
-<div class="right_b_1">
-	<a href="/redactor/heating" class="ind_links">
-		<div class="right_b_1t">Программа отопление</div>
-
-		<div class="schem_ln">
-			<img src="/img/prg-ot-1.jpg">
-		</div>
-	</a>
-</div>
-<? // otop ?>
-
-<? // skeleton-wf ---- ?>
-<div class="right_b_1">
-	<a href="https://ingplan.ru/app/warm-floor" class="ind_links" target="_blank">
-		<div class="right_b_1t">Автопостроение<br>теплого пола</div>
-
-		<div class="schem_ln">
-			<img src="/img/staty/prev/auto-wf.jpg">
-		</div>
-	</a>
-</div>
-<? // skeleton-wf ---- ?>
-
-<? // eng-plan ?>
-<div class="right_b_1">
-	<a href="https://engineering-plan.ru/" class="ind_links" target="_blank">
-		<div class="right_b_1t">Конструктор<br>загородного дома</div>
-
-		<div class="schem_ln">
-			<img src="/img/staty/prev/eng-plan.jpg">
-		</div>
-	</a>
-</div>
-<? // eng-plan ?>
-
-
-<? // схемы ?>
-<? 
-$sql = "SELECT p.url AS url, c.h1 AS h1, c.img AS img
-FROM content_page c
-INNER JOIN page AS p on p.id_url = c.id_url 
-WHERE shablon = 'schema'
-ORDER BY id DESC";
-
-$r = $db->query($sql);
-$st = $r->fetchAll(PDO::FETCH_ASSOC);
-?>
-<div class="right_b_1">
-<div class="right_b_1t">Схемы</div>
-<?foreach ($st as $text) {?>
-<div class="schem_ln">
-<img src="<?=$text['img']?>">
-<a href="<?=$text['url']?>" class="ind_links"><?=$text['h1']?></a>
-</div>
-<?}?>
-</div>
-<? // схемы ?>
-
-
-<!-- otop_ind_1 -->
-<div class="ads_ind_1">
-<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5657772487610973" data-ad-slot="9912228641" data-ad-format="auto"></ins>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-</div>
-<!-- otop_ind_1 -->
-
-
-
-
-<? // последние статьи ?>
-<? 
-$sql = "SELECT p.url AS url, c.title AS title
-FROM content_page c
-INNER JOIN page AS p on p.id_url = c.id_url 
-WHERE shablon = 'staty'
-ORDER BY id DESC LIMIT 15";
-
-$r = $db->query($sql);
-$st = $r->fetchAll(PDO::FETCH_ASSOC);
-?>
-<div class="right_b_1">
-<div class="right_b_1t">Статьи</div>
-<?foreach ($st as $text) {?>
-<div class="ind_st">
-<a href="<?=$text['url']?>" class="ind_links"><?=$text['title']?></a>
-</div>
-<?}?>
-</div>
-<? // последние статьи ?>
-
-
-
-<div class="right_b_1">
-<div class="right_b_1t">О сайте</div>
-Сайт представляет из себя учебное пособие, только информация подается не в текстовом виде, а в видео уроках. <br><br>
-Данный способ выбран потому что, позволяет достаточно быстро обучить монтажным работам. <br><br>
-Сам процесс монтажа достаточно прост, необходимо один раз увидеть, для того чтобы начать самостоятельно воплощать увиденное в жизнь. <br><br>
-На сайте собран многолетний опыт профессионалов монтажников занимающихся этой областью более 20 лет. <br><br>
-У нас имеется вся необходимая информация, требуемая для самостоятельного монтажа системы отопления частного дома.
-</div>
-
-
-
-</div>
-<div class="clear"></div>
-<? // блок с содержанием  ?>
-
-
-
