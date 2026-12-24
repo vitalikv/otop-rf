@@ -47,7 +47,7 @@ if ($errors) {
 }
 
 // Получатель формы задаётся отдельно от публичного адреса поддержки.
-$recipient = '9455469@mail.ru';
+$recipient = 'otoplenie-doma-1@mail.ru';
 $subject = '=?UTF-8?B?'.base64_encode('С сайта «Отопление»').'?=';
 $headers = implode("\r\n", [
     'From: mess@otoplenie.ru',

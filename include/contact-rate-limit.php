@@ -6,7 +6,9 @@ function contactRetryAfter(string $fingerprint, bool $sendFailed = false): int
     $window = 600;
     $maxAttempts = 5;
     $duplicateDelay = 60;
-    $dir = sys_get_temp_dir().'/otop-contact-'.hash('sha256', __DIR__);
+    // При ограничении open_basedir системный /tmp может быть недоступен сайту.
+    $tempDir = ini_get('upload_tmp_dir') ?: sys_get_temp_dir();
+    $dir = rtrim($tempDir, '/\\').'/otop-contact-'.hash('sha256', __DIR__);
     if (!is_dir($dir) && !@mkdir($dir, 0700) && !is_dir($dir)) {
         throw new RuntimeException('Cannot create contact rate limit directory');
     }
